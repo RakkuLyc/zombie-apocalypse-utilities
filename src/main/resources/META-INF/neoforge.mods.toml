@@ -1,0 +1,55 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mixins]]
+config="zombieapocalypseutilities.mixins.json"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="Rakku"
+logoFile="icon.png"
+logoBlur=false
+description='''The core of a zombie apocalypse: daytime zombies, zombies-only spawns, sun immunity, gradual block breaking and building, zombie drops and a zombie horde. Each module can be switched on or off in the config.'''
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.265,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="[${minecraft_version}]"
+ordering="NONE"
+side="BOTH"
+
+# Mods this one replaces. Running them together duplicates spawns, drops and block breaking.
+# "incompatible" makes the game refuse to start with them (this mod replaces them).
+[[dependencies.${mod_id}]]
+modId="mobsunscreen"
+type="incompatible"
+reason="Zombie Apocalypse Utilities replaces Mob Sunscreen (module C: sun immunity)."
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="onlyzombiesspawn"
+type="incompatible"
+reason="Zombie Apocalypse Utilities replaces Only Zombies Spawn (module B: zombies-only spawns)."
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="zbb"
+type="incompatible"
+reason="Zombie Apocalypse Utilities replaces Zombies Break & Build (module D: block breaking and building)."
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"

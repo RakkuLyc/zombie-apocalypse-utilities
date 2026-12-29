@@ -1,0 +1,22 @@
+.gradle/
+build/
+run/
+.idea/
+*.iml
+.vscode/
+*.log
+hs_err_pid*
+
+# Internal working notes: kept on disk, not published
+/CLAUDE.md
+/.claude/
+/docs/HISTORY.md
+/docs/INCONTROL-SPAWNER-ANALYSIS.md
+/docs/REFERENCE-ANALYSIS.md
+/docs/RELEASE-AUDIT.md
+/docs/TECHNICAL-PLAN.md
+/docs/TESTING.md
+
+# Local leftovers that are not part of the project
+/applications/
+/claude/

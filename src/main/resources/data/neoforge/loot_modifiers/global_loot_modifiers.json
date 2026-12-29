@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "entries": [
+    "zombieapocalypseutilities:zombie_extras_overworld",
+    "zombieapocalypseutilities:zombie_extras_nether",
+    "zombieapocalypseutilities:zombie_extras_the_end"
+  ]
+}
